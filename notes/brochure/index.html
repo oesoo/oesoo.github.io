@@ -5,27 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@700&family=Noto+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
 <title>3일짜리 브로슈어를 반나절 작업으로 줄이는 중 — 전외수 (Oesoo Jeon)</title>
 <meta name="description" content="MNC 한국법인 1인 마컴 담당자가 매달 3일 걸리던 월간 프로모션 브로슈어 제작을, 반복은 AI에 맡기고 판단은 사람이 하는 방식으로 나눠 반나절 작업으로 줄여 가는 기록.">
 <link rel="canonical" href="https://oesoo.github.io/notes/brochure/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="article">
 <meta property="og:title" content="3일짜리 브로슈어를 반나절 작업으로 줄이는 중 — 전외수 (Oesoo Jeon)">
 <meta property="og:description" content="반복은 AI가, 판단은 사람이. 월간 브로슈어 제작을 반나절 작업으로 줄여 가는 기록">
 <meta property="og:url" content="https://oesoo.github.io/notes/brochure/">
-<meta property="og:image" content="https://oesoo.github.io/og.jpg">
+<meta property="og:image" content="https://oesoo.github.io/notes/brochure/covers.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="670">
+<meta property="og:site_name" content="전외수">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
-"@context": "https://schema.org",
-"@type": "Article",
-"headline": "3일짜리 브로슈어를 반나절 작업으로 줄이는 중",
-"url": "https://oesoo.github.io/notes/brochure/",
-"inLanguage": "ko",
-"datePublished": "2026-11-05T18:00:00+09:00",
-"dateModified": "2026-11-14T17:00:00+09:00",
-"isPartOf": { "@type": "WebSite", "url": "https://oesoo.github.io/" },
-"author": { "@type": "Person", "name": "전외수", "alternateName": ["Oesoo Jeon", "Oesoo (Wes) Jeon", "Jeon Oesoo"], "url": "https://oesoo.github.io/" },
-"keywords": ["업무 반자동화", "AI 활용", "프로모션 브로슈어", "B2B 마케팅", "1인 마컴"]
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "3일짜리 브로슈어를 반나절 작업으로 줄이는 중",
+  "url": "https://oesoo.github.io/notes/brochure/",
+  "image": "https://oesoo.github.io/notes/brochure/covers.jpg",
+  "inLanguage": "ko",
+  "datePublished": "2026-11-05T18:00:00+09:00",
+  "dateModified": "2026-11-14T17:00:00+09:00",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://oesoo.github.io/#website",
+    "name": "전외수",
+    "url": "https://oesoo.github.io/"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://oesoo.github.io/#person",
+    "name": "전외수",
+    "alternateName": [
+      "Oesoo Jeon",
+      "Oesoo (Wes) Jeon",
+      "Jeon Oesoo"
+    ],
+    "url": "https://oesoo.github.io/"
+  },
+  "keywords": [
+    "업무 반자동화",
+    "AI 활용",
+    "프로모션 브로슈어",
+    "B2B 마케팅",
+    "1인 마컴"
+  ]
 }
 </script>
 <style>
@@ -120,7 +150,7 @@ h1, h2, h3, .romanized { font-family: var(--font-display); }
 <h2>먼저 자리 잡은 화면용 마무리</h2>
 <p>인쇄용 브로슈어를 발주하고 나면, 영업 현장에서 화면으로 열어 볼 PDF를 따로 만든다. 지면 속 제품마다 주문 카트에 담기는 링크를 심어야 하는데, 전에는 이 링크를 내가 하나하나 손으로 걸었다.</p>
 <p>지금은 작업 흐름이 어느 정도 잡혔다. 내가 인쇄용 원고를 화면용 색상(RGB)으로 바꾸고 바코드와 동영상 QR 위에 '재생 표시 아이콘'을 얹어 두면, AI가 제품 엑셀 목록과 대조해서 링크를 한꺼번에 넣고 파일 용량을 3~4MB 선으로 줄여 준다.</p>
-<p>제품군별 카탈로그는 사정이 조금 다른 게, 프리미엄 수공구 라인만 모은 카탈로그나 종합 제품 카탈로그 등이 나눠져 있는데, 혼자 손으로 감당할 수 있는 분량이 아니었기 때문에 작년에 한 번은 인도에 있는 그룹 계열사에 외주로 맡겨 보기도 했다. 매달의 브로슈어 링크 작업을 AI가 맡고 있고, 카탈로그 작업은 성격이 같거나 더 단순해서 같은 방식으로 맡길 수 있겠다는 생각이 든다.</p>
+<p>제품군별 카탈로그는 사정이 조금 다른 게, 프리미엄 수공구 라인만 모은 카탈로그나 종합 제품 카탈로그 등이 나뉘어 있는데, 혼자 손으로 감당할 수 있는 분량이 아니었기 때문에 작년에 한 번은 인도에 있는 그룹 계열사에 외주로 맡겨 보기도 했다. 매달의 브로슈어 링크 작업을 AI가 맡고 있고, 카탈로그 작업은 성격이 같거나 더 단순해서 같은 방식으로 맡길 수 있겠다는 생각이 든다.</p>
 <h2>검수부터 시험했다</h2>
 <p>11월호는 내가 90% 이상 직접 작업했다. 새 자동화 체계를 아직 온전히 믿지 못했고, 방식을 새로 익히는 것보다 익숙한 손놀림으로 쳐내는 편이 빠르다고 느꼈기 때문이다. 그래도 일부 과정은 새 방식으로 시험해 봤다.</p>
 <p>가장 먼저 효과를 확인한 곳은 오탈자 검수였다. 전에는 두 사람이 마주 앉아 글자를 하나하나 짚어 가며 확인했는데, 이번에는 AI한테 먼저 대조를 맡겼다. 노파심에 결과를 다시 확인해 보니 사람이 짚어 내던 것과 같아서, 이 단계만큼은 믿고 맡겨도 되겠다 싶었다.</p>
